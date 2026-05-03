@@ -656,9 +656,27 @@ a {
     padding-top: 32px;
     border-top: 1px solid #edede817;
 }
+.lets-talk:hover{
+    color: #FE3F03;
+}
 
-
-
+.say-hi:hover{
+    color: #FE3F03;
+}
+.lets-talk::after {
+	content: "";
+	display: block;
+	width: 100%;
+	height: 4px;
+	background-color: #FE3F03;
+	transition: transform 0.5s ease-out;
+	margin-top: 3px;
+	transform: scaleX(0);
+    transform-origin: left; 
+}
+.lets-talk:hover::after {
+	transform: scaleX(1);
+}
 
 
 
